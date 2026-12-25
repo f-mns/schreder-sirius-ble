@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schreder-sirius-ble"
+version = "0.1.0"
+description = "Reverse-engineered control library + CLI for the Schréder 'SCHREDER BLE' / Sirius Bluetooth LE street-light driver (Teceo family, CSR101x)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "schreder-sirius-ble contributors" }]
+keywords = [
+    "schreder", "schréder", "sirius", "schreder-ble", "teceo", "lgit",
+    "streetlight", "street-light", "luminaire", "ble", "bluetooth-low-energy",
+    "csr1010", "csr1011", "uenergy", "reverse-engineering", "gatt", "iot-security",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Hardware",
+]
+dependencies = [
+    "bleak>=0.21",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/f-mns/schreder-sirius-ble"
+Documentation = "https://github.com/f-mns/schreder-sirius-ble/tree/main/docs"
+Issues = "https://github.com/f-mns/schreder-sirius-ble/issues"
+
+[project.scripts]
+sirius-ctl = "schreder_sirius.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["schreder_sirius*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

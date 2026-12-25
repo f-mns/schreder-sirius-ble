@@ -1,0 +1,19 @@
+{
+  "_comment": "Anonymised example of a `sirius-ctl dump` state file. Real device identifiers (MAC in CS block 0, serial in bank 4) are replaced with placeholders. All 7 CS blocks (word offsets 0..60) are present so offline decoding of the full 140-byte image works; the fade time at byte 0x70 decodes to 2000 ms (D0 07).",
+  "address": "AA:BB:CC:DD:EE:FF",
+  "created": "2026-01-01T00:00:00",
+  "cs": {
+    "0":  "54 00 AA AA AA AA AA AA 20 00 00 00 00 00 00 00 00 00 00 00",
+    "10": "00 00 00 00 00 00 00 00 00 00 00 00 28 00 00 00 06 00 FF F7",
+    "20": "E5 3F 00 00 00 3F 30 75 98 3A 00 00 9D 00 0F 00 09 00 0A 00",
+    "30": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "40": "00 00 00 00 00 00 00 00 00 00 00 00 0A 00 0F 80 44 47 6D 09",
+    "50": "35 0A 34 0A 00 41 40 00 00 10 01 00 D0 07 10 27 00 00 38 FF",
+    "60": "E2 04 06 FF FD 0A 05 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  "eeprom": {
+    "3:0": "04 09 50 49 53 45 41 30 34 30 58",
+    "4:0": "04 10 53 41 4D 50 4C 45 30 31 32 33 34 35 36 37 38 39",
+    "7:0": "04 08 01 02 03 04 05 06 07 08"
+  }
+}
